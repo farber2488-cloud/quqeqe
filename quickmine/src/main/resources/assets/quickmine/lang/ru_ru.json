@@ -1,0 +1,16 @@
+{
+  "key.quickmine.open_menu": "Открыть меню быстрой добычи",
+  "key.category.quickmine.main": "Быстрая добыча и стройка",
+  "quickmine.screen.title": "Быстрая добыча и стройка",
+  "quickmine.vein_mining": "Добыча жилы",
+  "quickmine.tree_chopping": "Срубка дерева",
+  "quickmine.max_blocks": "Блоков за раз: %s",
+  "quickmine.fast_build": "Быстрая постройка",
+  "quickmine.piece": "Элемент",
+  "quickmine.piece.floor": "Фундамент/пол 3x3",
+  "quickmine.piece.wall": "Стена 3x3",
+  "quickmine.piece.doorway": "Стена с дверным проёмом",
+  "quickmine.piece.window": "Стена с окном",
+  "quickmine.on": "ВКЛ",
+  "quickmine.off": "ВЫКЛ"
+}

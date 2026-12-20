@@ -1,0 +1,16 @@
+{
+  "key.quickmine.open_menu": "Open Quick Mine menu",
+  "key.category.quickmine.main": "Quick Mine and Build",
+  "quickmine.screen.title": "Quick Mine and Build",
+  "quickmine.vein_mining": "Vein mining",
+  "quickmine.tree_chopping": "Tree chopping",
+  "quickmine.max_blocks": "Blocks per action: %s",
+  "quickmine.fast_build": "Fast building",
+  "quickmine.piece": "Piece",
+  "quickmine.piece.floor": "Floor 3x3",
+  "quickmine.piece.wall": "Wall 3x3",
+  "quickmine.piece.doorway": "Doorway",
+  "quickmine.piece.window": "Window wall",
+  "quickmine.on": "ON",
+  "quickmine.off": "OFF"
+}
